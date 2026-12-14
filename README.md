@@ -1,7 +1,11 @@
+<img align="left" width="96" height="96" src="docs/icon.png" alt="JMGO Settings">
+
 # JMGO Settings
 
 Settings screen clone for JMGO laser projectors: unlocks the options the stock firmware hides.
 Клон экрана настроек проекторов JMGO — [по-русски ниже](#по-русски).
+
+<br clear="left">
 
 **Download:** [latest release](../../releases/latest) — `JMGO_Settings_V<version>.apk`, installs on the projector.
 
